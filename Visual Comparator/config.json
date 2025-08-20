@@ -1,0 +1,36 @@
+{
+  "baselineImagesDir": "baseline-images",
+  "screenshotsDir": "screenshots",
+  "differencesDir": "differences",
+  "browserWidth": 1920,
+  "browserHeight": 1080,
+  "waitTimeout": 10,
+  "threshold": 0.1,
+  "tests": [
+    {
+      "name": "google_homepage",
+      "url": "https://www.google.com",
+      "baselineImage": "google_homepage.png"
+    },
+    {
+      "name": "github_homepage",
+      "url": "https://github.com",
+      "baselineImage": "github_homepage.png"
+    },
+    {
+      "name": "stackoverflow_homepage",
+      "url": "https://stackoverflow.com",
+      "baselineImage": "stackoverflow_homepage.png"
+    },
+    {
+      "name": "microsoft_homepage",
+      "url": "https://www.microsoft.com",
+      "baselineImage": "microsoft_homepage.png"
+    },
+    {
+      "name": "amazon_homepage",
+      "url": "https://www.amazon.com",
+      "baselineImage": "amazon_homepage.png"
+    }
+  ]
+} 

@@ -1,0 +1,36 @@
+{
+  "baselineImagesDir": "baseline-images",
+  "screenshotsDir": "screenshots",
+  "differencesDir": "differences",
+  "browserWidth": 1920,
+  "browserHeight": 1080,
+  "waitTimeout": 15,
+  "threshold": 0.05,
+  "tests": [
+    {
+      "name": "wikipedia_homepage",
+      "url": "https://www.wikipedia.org",
+      "baselineImage": "wikipedia_homepage.png"
+    },
+    {
+      "name": "reddit_homepage",
+      "url": "https://www.reddit.com",
+      "baselineImage": "reddit_homepage.png"
+    },
+    {
+      "name": "stackoverflow_homepage",
+      "url": "https://stackoverflow.com",
+      "baselineImage": "stackoverflow_homepage.png"
+    },
+    {
+      "name": "github_homepage",
+      "url": "https://github.com",
+      "baselineImage": "github_homepage.png"
+    },
+    {
+      "name": "linkedin_homepage",
+      "url": "https://www.linkedin.com",
+      "baselineImage": "linkedin_homepage.png"
+    }
+  ]
+} 
